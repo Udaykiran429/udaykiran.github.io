@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Arena</title>
+</head>
+
+ <link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="main">
+  <div class="title">
+    <h1>NOTES ARENA</h1>
+  </div> 
+
+<nav class="navbar">
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Semester</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Account</a></li>
+    </ul>
+</nav>
+
+
+  </div>
+  <div class="about">
+    <h1 class="head">DJDC OFFICIAL NOTES WEBSITE</h1>
+    <p class="content">Hello,Students!This the Official Website of our College DJDC,ADN.In this website,you people will get "FREE PDF NOTES" of your subjects.The PDF's are been uploaded semester wisely. Just select your semester and download the notes that you want.The all Copyrights are belongs to DJDC,ADN.If anyone copies our content,please make sure to raise a complaint through the conatct number given in this site.</p>
+
+    <h1 class="course">Our Free Courses</h1>
+
+   
+    <div class="subjects-container">
+   
+      
+    <div class="subject-card" onclick="openVideo('https://www.youtube.com/embed/m8Dpqwi7-lk')">
+        <h3>C Language</h3>
+   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq4FK-H-yNLJB0yOZxJ9y9OW6o9JCouaM-rw&s" alt="Online Image">
+   </div>
+
+
+    <div class="subject-card" onclick="openVideo('https://www.youtube.com/embed/eMddkuZxtOU')">
+        <h3>Java</h3>
+   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9I-1OufFLEMTcz7aZAs_RfaRDJc5l6NrXZw&s" alt="Online Image">
+   </div>
+
+
+   <div class="subject-card" onclick="openVideo('https://www.youtube.com/embed/NbzGhiQICDU')">
+        <h3>Python</h3>
+   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-WR4rHoPK0jj9ks-h6yY2rn3PkLBWUKlLHw&s" alt="Online Image">
+</div>
+
+<div id="videoModal" class="video-modal">
+    <div class="video-content">
+        <span class="close-btn" onclick="closeVideo()">✖</span>
+        <iframe id="videoFrame"
+                src=""
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+        </iframe>
+    </div>
+</div>
+
+ <!-- BCA honors Notes Making code block -->
+  
+<!-- NAV BAR -->
+<nav class="nav">
+    <div class="nav-logo">BCA Honors</div>
+    <ul class="nav-menu">
+        <li><a href="#" class="tab-link active" onclick="opensem(event, 'sem1')">Sem 1</a></li>
+        <li><a href="#" class="tab-link" onclick="opensem(event, 'sem2')">Sem 2</a></li>
+        <li><a href="#" class="tab-link" onclick="opensem(event, 'sem3')">Sem 3</a></li>
+        <li><a href="#" class="tab-link" onclick="opensem(event, 'sem4')">Sem 4</a></li>
+        <li><a href="#" class="tab-link" onclick="opensem(event, 'sem5')">Sem 5</a></li>
+        <li><a href="#" class="tab-link" onclick="opensem(event, 'sem6')">Sem 6</a></li>
+    </ul>
+</nav>
+
+<!-- CONTENT AREA -->
+<div class="content-wrapper">
+
+    <div id="sem1" class="tab-content active">
+        <h2>Semester 1 Notes</h2>
+        <a href="#">📘 C Programming Notes</a><br>
+        <a href="#">📘 Computer Fundamentals and Office Automation Tools</a><br>
+        <a href="#">📘 Fundamentals of AI</a><br>
+        <a href="https://drive.google.com/drive/folders/1v6aFyR9zAdwuwpvn17DbmImdZzBT5BeM?usp=sharing">📘 Telugu</a><br>
+        <a href="#">📘 English</a><br>
+        <a href="#">📘 Hindi</a><br>
+    </div>
+
+    <div id="sem2" class="tab-content">
+        <h2>Semester 2 Notes</h2>
+        <a href="#">📘 Data Structures</a><br>
+        <a href="#">📘 Operating Systems</a>
+    </div>
+
+    <div id="sem3" class="tab-content">
+        <h2>Semester 3 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+    <div id="sem4" class="tab-content">
+        <h2>Semester 4 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+    <div id="sem5" class="tab-content">
+        <h2>Semester 5 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+ 
+    <div id="sem6" class="tab-content">
+        <h2>Semester 6 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+</div>
+
+
+
+
+<!--Bcom honors Notes Making code block -->
+
+
+
+<nav class="nav1">
+    <div class="nav-logo1">BCOM Honors</div>
+    <ul class="nav-menu1">
+        <li><a href="#" class="tab-link1 active" onclick="openSem(event, 'semA1')">Sem 1</a></li>
+        <li><a href="#" class="tab-link1" onclick="openSem(event, 'semA2')">Sem 2</a></li>
+        <li><a href="#" class="tab-link1" onclick="openSem(event, 'semA3')">Sem 3</a></li>
+        <li><a href="#" class="tab-link1" onclick="openSem(event, 'semA4')">Sem 4</a></li>
+        <li><a href="#" class="tab-link1" onclick="openSem(event, 'semA5')">Sem 5</a></li>
+        <li><a href="#" class="tab-link1" onclick="openSem(event, 'semA6')">Sem 6</a></li>
+    </ul>
+</nav>
+<div class="content-wrapper1">
+
+    <div id="semA1" class="tab-content1 active">
+        <h2>Semester 1 Notes</h2>
+        <a href="#">📘 Fundamentals of AI</a><br>
+        <a href="https://drive.google.com/drive/folders/1v6aFyR9zAdwuwpvn17DbmImdZzBT5BeM?usp=sharing">📘 Telugu</a><br>
+        <a href="#">📘 English</a><br>
+        <a href="#">📘 Hindi</a><br>
+        <a href="#">📘 Business organization Management</a><br>
+         <a href="#">📘 Computer Fundamentals & office automation tools</a><br>
+    </div>
+
+    <div id="semA2" class="tab-content1">
+        <h2>Semester 2 Notes</h2>
+        <a href="#">📘 Data Structures</a><br>
+        <a href="#">📘 Operating Systems</a>
+    </div>
+
+    <div id="semA3" class="tab-content1">
+        <h2>Semester 3 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+    <div id="semA4" class="tab-content1">
+        <h2>Semester 4 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+    <div id="semA5" class="tab-content1">
+        <h2>Semester 5 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+     <div id="semA6" class="tab-content1">
+        <h2>Semester 6 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+</div>
+
+
+
+<!-- BBA honors notes making code block -->
+
+
+<nav class="nav2">
+    <div class="nav-logo2">BBA Honors</div>
+    <ul class="nav-menu2">
+        <li><a href="#" class="tab-link2 active" onclick="OpenSem(event, 'semB1')">Sem 1</a></li>
+        <li><a href="#" class="tab-link2" onclick="OpenSem(event, 'semB2')">Sem 2</a></li>
+        <li><a href="#" class="tab-link2" onclick="OpenSem(event, 'semB3')">Sem 3</a></li>
+        <li><a href="#" class="tab-link2" onclick="OpenSem(event, 'semB4')">Sem 4</a></li>
+        <li><a href="#" class="tab-link2" onclick="OpenSem(event, 'semB5')">Sem 5</a></li>
+        <li><a href="#" class="tab-link2" onclick="OpenSem(event, 'semB6')">Sem 6</a></li>
+    </ul>
+</nav>
+<div class="content-wrapper2">
+
+    <div id="semB1" class="tab-content2 active">
+        <h2>Semester 1 Notes</h2>
+        <a href="#">📘 Fundamentals of AI</a><br>
+        <a href="https://drive.google.com/drive/folders/1v6aFyR9zAdwuwpvn17DbmImdZzBT5BeM?usp=sharing">📘 Telugu</a><br>
+        <a href="#">📘 English</a><br>
+        <a href="#">📘 Hindi</a><br>
+        <a href="#">📘 Commerce</a><br>
+    </div>
+
+    <div id="semB2" class="tab-content2">
+        <h2>Semester 2 Notes</h2>
+        <a href="#">📘 Data Structures</a><br>
+        <a href="#">📘 Operating Systems</a>
+    </div>
+
+    <div id="semB3" class="tab-content2">
+        <h2>Semester 3 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+    <div id="semB4" class="tab-content2">
+        <h2>Semester 4 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+    <div id="semB5" class="tab-content2">
+        <h2>Semester 5 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+    <div id="semB6" class="tab-content2">
+        <h2>Semester 6 Notes</h2>
+        <p>Notes will be updated soon.</p>
+    </div>
+
+
+</div>
+
+ </div>
+</div>
+ </div>
+ <script src="script.js"></script>   
+</body>
+</html>
